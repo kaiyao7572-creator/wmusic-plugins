@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "plugins": [
+    {
+      "id": "spotify-import",
+      "name": "Spotify import",
+      "author": "Kai",
+      "description": "Import your own Spotify playlists and liked songs into wmusic. Read-only metadata through your own Spotify developer app; no secret, no password.",
+      "version": "1.1.0",
+      "abilities": [
+        "library"
+      ],
+      "url": "https://github.com/kaiyao7572-creator/wmusic-spotify-plugin/releases/download/v1.1.0/spotify-import.wmplug",
+      "sha256": "750ec6d016e8f2575948b5dba595ed045fbe590c07658c53be8bf6e1c576d1f8",
+      "size": 101221,
+      "homepage": "https://github.com/kaiyao7572-creator/wmusic-spotify-plugin"
+    }
+  ]
+}
