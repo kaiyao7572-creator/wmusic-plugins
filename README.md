@@ -25,6 +25,7 @@ https://raw.githubusercontent.com/kaiyao7572-creator/wmusic-plugins/main/catalog
       "version": "1.1.0",
       "abilities": ["library"],
       "url": "https://example.com/spotify-import.wmplug",
+      "mirrors": ["https://example.org/spotify-import.wmplug"],
       "sha256": "<64 lowercase hex characters>",
       "size": 99471,
       "homepage": "https://example.com/spotify-import"
@@ -38,6 +39,10 @@ https://raw.githubusercontent.com/kaiyao7572-creator/wmusic-plugins/main/catalog
   `library`.
 - `url` must be `https://` and end in `.wmplug`; `sha256` and `size` must match
   that exact file, or wmusic refuses the download.
+- `mirrors` is optional: up to three more `https://` places with the same file.
+  Ebb tries them when `url` fails. Ebb 0.3.6 and older use only `url`.
+- Packages of this list are in `packages/`, on the same host as the list: who
+  can read the list can also get the plugin.
 - `version` is the version inside the `.wmplug` manifest. wmusic shows
   **Update to vX** when the catalog has a newer one than the installed plugin.
 - `homepage` is where a user can read about the plugin and its source.
